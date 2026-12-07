@@ -20,7 +20,7 @@ Photos stay on the device. Pixora protects favorites and edited photos, and asks
 
 <p>
   <img src="assets/pixora-home.png" alt="Pixora Home in demo mode, showing photo groups and cleanup categories" width="250" />
-  <img src="assets/pixora-compare.png" alt="Pixora Compare screen with a full-size photo, a filmstrip, and keep or clear choices" width="250" />
+  <img src="assets/pixora-compare.png" alt="Pixora Compare screen with a cat photo and a filmstrip of similar shots" width="250" />
 </p>
 
 ### Quorum — Multi-Model AI Chat
