@@ -4,11 +4,24 @@ Senior Frontend Engineer in San Francisco with 9+ years of experience building p
 
 I build customer-facing interfaces, reusable components, and shared frontend tooling. My experience includes leading two developers on a website and online booking experience for a 22-clinic veterinary network, and building component libraries and API tooling used by multiple teams.
 
-My current projects explore AI interfaces: parallel model responses, anonymous peer evaluation, photo review, and editable shopping plans. I use AI coding tools alongside code review and automated checks.
+My current projects include on-device photo review, multi-model AI chat with anonymous peer evaluation, and an editable shopping planner. I use AI coding tools alongside code review and automated checks.
 
 **[Portfolio](https://www.alona-portfolio.dev/)** | **[LinkedIn](https://www.linkedin.com/in/alona-pakhniuk)**
 
 ## Selected projects
+
+### Pixora — iPhone Photo Cleanup
+
+A native iPhone app that groups similar photos, suggests the best shot on-device, and lets you compare shots before deciding what to keep. Separate cleanup views surface screenshots, large videos, and blurry or dark photos.
+
+Photos stay on the device. Pixora protects favorites and edited photos, and asks for iOS confirmation before deleting anything from the cleanup queue.
+
+**SwiftUI · PhotoKit · Vision · SQLite** · [Source and setup](https://github.com/pakhniuk/pixora-app/tree/phase-1-beta)
+
+<p>
+  <img src="assets/pixora-home.png" alt="Pixora Home in demo mode, showing photo groups and cleanup categories" width="250" />
+  <img src="assets/pixora-compare.png" alt="Pixora Compare screen with a full-size photo, a filmstrip, and keep or clear choices" width="250" />
+</p>
 
 ### Quorum — Multi-Model AI Chat
 
@@ -16,17 +29,7 @@ One prompt, multiple model responses, and anonymous peer reviews. Includes model
 
 **Next.js · React · TypeScript · Vercel AI SDK** · [Try the demo](https://quorum-multi-llm-chat.vercel.app/)
 
-![Quorum model selection and chat interface in demo mode](assets/quorum-demo.png)
-
 The public demo uses scripted responses and illustrative scores. Live mode uses the visitor's Vercel AI Gateway key. Source code is private.
-
-### Pixora — Photo Review
-
-Groups similar photos in the browser and suggests the best shot using local sharpness and exposure checks. Includes a server-side OpenAI integration, Playwright tests, and a SwiftUI iPhone prototype.
-
-**React · TypeScript · Vite · Node.js · Playwright** · [Source and setup](https://github.com/pakhniuk/pixora-app)
-
-Local prototype. Successful live AI comparison is not yet verified; the README documents test coverage and limitations.
 
 ### codine — GitHub Code Counter
 
